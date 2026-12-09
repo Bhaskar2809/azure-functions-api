@@ -21,5 +21,5 @@ Requires Azure Functions Core Tools v4.
 3. In this GitHub repo: Settings -> Secrets and variables -> Actions -> New secret
    - Name: `AZURE_FUNCTIONAPP_PUBLISH_PROFILE`
    - Value: the full contents of the downloaded file.
-4. Add the deploy workflow (see `deploy.yml.txt` below or the zip) at `.github/workflows/deploy.yml` and set `AZURE_FUNCTIONAPP_NAME` to your Function App name.
+4. Move `deploy.yml.example` to `.github/workflows/deploy.yml` (GitHub web UI: Add file -> Create new file, paste the contents) and set `AZURE_FUNCTIONAPP_NAME` to your Function App name.
 5. Push to `main`; the workflow deploys automatically.
